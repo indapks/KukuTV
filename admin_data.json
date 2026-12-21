@@ -1,0 +1,25 @@
+{
+  "access_token": "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozODkxMTI2NTEsImV4cCI6MTc4ODY4NDQxOSwic3ViX3Byb2ZpbGVfaWQiOjczODA0MjczLCJ1bmlxdWVfaWQiOiI4NGRiMDQ5Yy1mMDM4LTQyNWQtYjMwZC00YzRhZjI0OTQ3M2MifQ.vXLPCwdj-_3me_LWaTFJqwmGN4nFvU66IXCI10brqLJ9o8Velx7UB4TGJPDgZ3hwuRqPPfx0RVgGZAKauwdviQ",
+  "refresh_token": "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozODkxMTI2NTEsImV4cCI6MTc5MDczODcwNSwic3ViX3Byb2ZpbGVfaWQiOjczODA0MjczLCJ1bmlxdWVfaWQiOiI4NGRiMDQ5Yy1mMDM4LTQyNWQtYjMwZC00YzRhZjI0OTQ3M2MifQ.2k92n5qVrBYHK0xXojvrRbqTjiLJfdZcoGsz9KrG7SeGKpTD6BJ9WHr4-pDOsNn9SDTnZkIq_Zax4xnOnUCoWg",
+  "uuid_token": "",
+  "user": {
+    "id": 389112651,
+    "sub_profile_id": 73804273,
+    "name": "Vocal_Sage549l",
+    "email": "pdhan2491@gmail.com",
+    "avatar": {
+      "32": "https://d1l07mcd18xic4.cloudfront.net/sub_profile_avatar_new/arc_svg/arc_9.svg",
+      "64": "https://d1l07mcd18xic4.cloudfront.net/sub_profile_avatar_new/arc_svg/arc_9.svg",
+      "128": "https://d1l07mcd18xic4.cloudfront.net/sub_profile_avatar_new/arc_svg/arc_9.svg",
+      "256": "https://d1l07mcd18xic4.cloudfront.net/sub_profile_avatar_new/arc_svg/arc_9.svg"
+    },
+    "uuid": "425164cb58fa4b7c8bcf73fc0b9560b3",
+    "has_premium": true,
+    "username": "+917498241027",
+    "phone": "+917498241027",
+    "joined_on": 1788146560,
+    "firebase_uid": "31t4Q30D3OUzJWIQFZBHWIDkWIj2"
+  },
+  "phone": "917498241027",
+  "captured_at": 1788677219.8730085
+}
