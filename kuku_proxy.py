@@ -6,9 +6,9 @@ import time
 import urllib.parse
 
 app = Flask(__name__)
-TARGET = 'https://api.kukufm.com'
+TARGET = 'https://kukufm.com'
 SKIP = {'host', 'content-length', 'transfer-encoding', 'connection', 'accept-encoding'}
-ADMIN_FILE = '/www/wwwroot/kuku.elitemods.in/admin_data.json'
+ADMIN_FILE = 'www/wwwroot/kuku.indapks.shop/admin_data.json'
 
 # 🔑 Browser se access karne ke liye Secret Key
 ADMIN_SECRET = "legend_admin_9988"
